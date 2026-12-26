@@ -1,0 +1,32 @@
+name: stock
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: stock
+jobs:
+  stock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update stock from supplier feeds
+        env:
+          SUPPLIER_FEEDS: ${{ secrets.SUPPLIER_FEEDS }}
+          PROM_TOKEN: ${{ secrets.PROM_TOKEN }}
+        run: python3 tools/stock.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "stock-bot"
+          git config user.email "stock-bot@users.noreply.github.com"
+          git add prom-stock.yml stock_state.json || true
+          git diff --cached --quiet || (git commit -q -m "stock $(date -u +%F_%H:%M)" && git pull -q --rebase && git push -q)
+      - name: Keep schedule alive
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/stock.yml/enable" || true
