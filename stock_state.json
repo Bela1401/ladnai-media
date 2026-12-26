@@ -1,0 +1,16 @@
+{
+ "sequoia2000": {
+  "count": 6680,
+  "at": "2026-12-26T14:04+00:00"
+ },
+ "last_run": {
+  "at": "2026-12-26T14:04+00:00",
+  "items": 19,
+  "available": 13,
+  "prom": {
+   "processed": 0,
+   "errors": 0
+  },
+  "errors": []
+ }
+}
