@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26 20:59"><shop><name>Piv Oberta</name><currencies><currency id="UAH" rate="1"/></currencies><offers>
+<yml_catalog date="2026-12-27 00:56"><shop><name>Piv Oberta</name><currencies><currency id="UAH" rate="1"/></currencies><offers>
 <offer id="sequoia2000-1045710" available="true"><name>Змішувач для кухні GAPPO G4399-65 під осмос із гнучким силіконовим виливом, сатин/чорний</name><price>5490</price><currencyId>UAH</currencyId><quantity_in_stock>5</quantity_in_stock></offer>
 <offer id="sequoia2000-1045709" available="true"><name>Змішувач для кухні GAPPO G4399-66 під осмос, чорний, з гнучким силіконовим виливом</name><price>5585</price><currencyId>UAH</currencyId><quantity_in_stock>3</quantity_in_stock></offer>
-<offer id="sequoia2000-1046078" available="true"><name>Змішувач для кухні під осмос GAPPO G4395-60 з гнучким силіконовим виливом, хром/чорний</name><price>6739</price><currencyId>UAH</currencyId><quantity_in_stock>2</quantity_in_stock></offer>
+<offer id="sequoia2000-1046078" available="true"><name>Змішувач для кухні під осмос GAPPO G4395-60 з гнучким силіконовим виливом, хром/чорний</name><price>6739</price><currencyId>UAH</currencyId><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="sequoia2000-1046230" available="true"><name>Змішувач для кухні WEZER POD4Y-04B з гнучким силіконовим виливом, сатин/чорний</name><price>1015</price><currencyId>UAH</currencyId><quantity_in_stock>11</quantity_in_stock></offer>
 <offer id="sequoia2000-1055185" available="false"><name>Змішувач для кухні WEZER EKO4Y-01W з гнучким силіконовим виливом, 2 режими, сатин/білий</name><price>879</price><currencyId>UAH</currencyId><quantity_in_stock>0</quantity_in_stock></offer>
 <offer id="sequoia2000-1055186" available="false"><name>Змішувач для кухні WEZER EKO4Y-01G з гнучким силіконовим виливом, 2 режими, сірий</name><price>879</price><currencyId>UAH</currencyId><quantity_in_stock>0</quantity_in_stock></offer>
