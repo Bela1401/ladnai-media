@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2027-01-01 08:34"><shop><name>Piv Oberta</name><currencies><currency id="UAH" rate="1"/></currencies><offers>
+<yml_catalog date="2027-01-01 17:37"><shop><name>Piv Oberta</name><currencies><currency id="UAH" rate="1"/></currencies><offers>
 <offer id="sequoia2000-1033888" available="true"><name>Змішувач для ванни на борт FRAP F1146 з ручним душем, хром</name><price>5097</price><currencyId>UAH</currencyId><quantity_in_stock>5</quantity_in_stock></offer>
 <offer id="sequoia2000-1035781" available="true"><name>Змішувач для ванни Frap F32802 з ручним душем, нержавіюча сталь</name><price>3320</price><currencyId>UAH</currencyId><quantity_in_stock>5</quantity_in_stock></offer>
 <offer id="sequoia2000-1040787" available="true"><name>Змішувач для ванни FRAP F32802-6 чорний з коротким поворотним виливом і душем</name><price>3320</price><currencyId>UAH</currencyId><quantity_in_stock>3</quantity_in_stock></offer>
